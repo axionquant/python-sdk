@@ -157,6 +157,7 @@ Get Recommendation Trends	api-reference-and-responses.md	/^#### Get Recommendati
 Get Sector & Region Weights	api-reference-and-responses.md	/^#### Get Sector & Region Weights$/;"	t	subsection:Axion API Reference""Market Data APIs""6. ETFs API
 Get Social Media Sentiment	api-reference-and-responses.md	/^#### Get Social Media Sentiment$/;"	t	subsection:Axion API Reference""Alternative Data APIs""8. Sentiment API
 Get Specific Futures Ticker	api-reference-and-responses.md	/^#### Get Specific Futures Ticker$/;"	t	subsection:Axion API Reference""Market Data APIs""3. Futures API
+Get Stock Corporate Actions	api-reference-and-responses.md	/^#### Get Stock Corporate Actions$/;"	t	subsection:Axion API Reference""Market Data APIs""1. Stocks API
 Get Stock Ticker Details	api-reference-and-responses.md	/^#### Get Stock Ticker Details$/;"	t	subsection:Axion API Reference""Market Data APIs""1. Stocks API
 Get Top Holdings	api-reference-and-responses.md	/^#### Get Top Holdings$/;"	t	subsection:Axion API Reference""Market Data APIs""6. ETFs API
 Get Website Traffic	api-reference-and-responses.md	/^#### Get Website Traffic$/;"	t	subsection:Axion API Reference""Alternative Data APIs""10. Company Web Traffic API
@@ -224,6 +225,7 @@ _request	axion/axion.py	/^    def _request(self, method: str, path: str, params:
 _style_categorical_axis	axion/visualize.py	/^def _style_categorical_axis(fig: go.Figure) -> go.Figure:$/;"	f	typeref:typename:go.Figure
 _style_time_axis	axion/visualize.py	/^def _style_time_axis(fig: go.Figure, df: pd.DataFrame, x: str) -> go.Figure:$/;"	f	typeref:typename:go.Figure
 _style_value_axis	axion/visualize.py	/^def _style_value_axis(fig: go.Figure, values: pd.Series, axis: str = 'y',$/;"	f	typeref:typename:go.Figure
+actions	axion/axion.py	/^    def actions(self, ticker: str):$/;"	m	class:StocksAPI
 activity	axion/axion.py	/^    def activity(self, ticker: str):$/;"	m	class:InsidersAPI
 adx	axion/ta.py	/^def adx(df: pd.DataFrame, period: int = 14) -> pd.Series:$/;"	f	typeref:typename:pd.Series
 analyst	axion/axion.py	/^    def analyst(self, ticker: str):$/;"	m	class:SentimentAPI
