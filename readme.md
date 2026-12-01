@@ -58,6 +58,7 @@ Retrieve stock quotes, historical prices, ticker information, market gainers and
 client.stocks.tickers(country="america")
 client.stocks.ticker("AAPL")
 client.stocks.quote("AAPL")
+client.stocks.actions("AAPL")
 client.stocks.prices(
     "AAPL",
     from_date="2024-01-01",

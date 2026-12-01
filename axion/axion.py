@@ -245,6 +245,10 @@ class StocksAPI(BaseAPI):
         """Get a quote for a stock by its symbol."""
         return self._request("GET", f"stocks/{ticker}/quote")
 
+    def actions(self, ticker: str):
+        """Get dividend and split history for a stock."""
+        return self._request("GET", f"stocks/{ticker}/actions")
+
 
 class CryptoAPI(BaseAPI):
     def tickers(self, type: str = None):

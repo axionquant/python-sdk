@@ -61,6 +61,38 @@ GET /stocks/:ticker/prices
 ]
 ```
 
+#### Get Stock Corporate Actions
+```
+GET /stocks/:ticker/actions
+```
+**Path Params:** `ticker` (string, required) – Stock symbol.
+
+**Response Fields:** `dividends` (array of `{ amount, date }`), `splits` (array of `{ date, numerator, denominator, splitRatio }`).
+
+**Sample Response:**
+```json
+{
+  "dividends": [
+    {
+      "amount": 0.26,
+      "date": "2025-11-10T00:00:00.000Z"
+    },
+    {
+      "amount": 0.25,
+      "date": "2025-08-11T00:00:00.000Z"
+    }
+  ],
+  "splits": [
+    {
+      "date": "2020-08-31T00:00:00.000Z",
+      "numerator": 4,
+      "denominator": 1,
+      "splitRatio": "4:1"
+    }
+  ]
+}
+```
+
 #### Get All Stock Tickers
 ```
 GET /stocks/tickers
